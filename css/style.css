@@ -542,8 +542,50 @@ p {
 /* ── CERT CARDS ── */
 .cert-cards {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
+}
+
+.cert-card-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cert-card-mark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.cert-card-mark strong {
+  font-family: var(--font-serif);
+  font-size: 40px;
+  font-weight: 400;
+  color: #fff;
+  letter-spacing: 0.04em;
+}
+
+.cert-card-mark strong sup {
+  font-size: 0.35em;
+  vertical-align: super;
+}
+
+.cert-card-mark span {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.6);
+}
+
+.cert-card-info a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .cert-card {
